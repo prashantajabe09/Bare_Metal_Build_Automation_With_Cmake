@@ -1,0 +1,1 @@
+/usr/bin/arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -O0  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft --specs=nano.specs -T/home/prashant/CMake_Blog/bare_metal_with_cmake/Stm32_ls.ld -Wl,-Map=final.map CMakeFiles/BareMetal.dir/main.c.obj CMakeFiles/BareMetal.dir/Stm32_Startup.c.obj CMakeFiles/BareMetal.dir/syscalls.c.obj -o BareMetal.elf 

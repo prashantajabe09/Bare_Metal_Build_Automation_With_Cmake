@@ -1,0 +1,3 @@
+/home/prashant/CMake_Blog/bare_metal_with_cmake/build/CMakeFiles/BareMetal.dir
+/home/prashant/CMake_Blog/bare_metal_with_cmake/build/CMakeFiles/edit_cache.dir
+/home/prashant/CMake_Blog/bare_metal_with_cmake/build/CMakeFiles/rebuild_cache.dir

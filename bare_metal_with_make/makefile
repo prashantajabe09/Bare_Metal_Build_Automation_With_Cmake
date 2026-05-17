@@ -1,7 +1,7 @@
 CC= arm-none-eabi-gcc
 MACHINE= cortex-m3
 CFLAGS= -c -mcpu=$(MACHINE) -mthumb -mfloat-abi=soft -Wall -O0 -g
-LDFLAGS= -mcpu=$(MACHINE) -mthumb -mfloat-abi=soft --specs=nano.specs -T Stm32_ls.ld -Wl,-Map=final.map
+LDFLAGS= -mcpu=$(MACHINE) -mthumb -mfloat-abi=soft --specs=nano.specs -T Stm32_ls.ld -Wl,-Map=BareMetal.map
 OBJCOPY= arm-none-eabi-objcopy
 
 main.o:main.c
@@ -13,11 +13,11 @@ Stm32_Startup.o:Stm32_Startup.c
 syscalls.o:syscalls.c
 	$(CC) $(CFLAGS) syscalls.c -o syscalls.o
 
-final.elf:main.o Stm32_Startup.o syscalls.o
-	$(CC) $(LDFLAGS) main.o Stm32_Startup.o syscalls.o -o final.elf
+BareMetal.elf:main.o Stm32_Startup.o syscalls.o
+	$(CC) $(LDFLAGS) main.o Stm32_Startup.o syscalls.o -o BareMetal.elf
 
-final.hex:final.elf
-	$(OBJCOPY) -O ihex final.elf final.hex
+BareMetal.hex:BareMetal.elf
+	$(OBJCOPY) -O ihex BareMetal.elf BareMetal.hex
  
-final.bin:final.elf
-	$(OBJCOPY) -O binary final.elf final.bin
+BareMetal.bin:BareMetal.elf
+	$(OBJCOPY) -O binary BareMetal.elf BareMetal.bin

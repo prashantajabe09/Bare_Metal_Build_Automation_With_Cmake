@@ -446,7 +446,7 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
                 0x00000000200003a8                . = ALIGN (0x4)
                 0x00000000200003a8                end = .
                 0x00000000200003a8                __end__ = .
-OUTPUT(final.elf elf32-littlearm)
+OUTPUT(BareMetal.elf elf32-littlearm)
 LOAD linker stubs
 
 .ARM.attributes
